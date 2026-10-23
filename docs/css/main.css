@@ -2,84 +2,70 @@
 :root {
   --sidebar-width: clamp(280px, 22vw, 340px);
   --pink: #ff6f91;
-  --border: #e6d9c3;
-  --sidebar-bg: #fffdf8;
-  --page-bg: #fbf6ee;
-  --navbar-bg: #fff7e8;
-  --text-main: #3b3126;
-  --text-soft: #8a7a64;
-  --active-bg: #ffe7c7;
-  --hover-bg: #f6ecda;
-  --icon-btn-bg: #f1e6d2;
-  --icon-btn-color: #8a6b3f;
-  --subtitle-color: #9a6b2f;
-  --table-head-bg: #f3e6cc;
-  --table-head-color: #5a4528;
-  --overlay: rgba(59, 49, 38, 0.55);
-  --shadow-color: rgba(120, 90, 50, 0.18);
   --green: #2bac73;
   --orange: #ff914d;
+  --border: #ececf2;
+  --sidebar-bg: #ffffff;
+  --page-bg: #ffffff;
+  --navbar-bg: #f5f5f5;
+  --text-main: #23262f;
+  --text-soft: #6b7280;
+  --active-bg: #fff2e8;
+  --hover-bg: #f7f7fa;
+  --icon-btn-bg: #f2f3f5;
+  --icon-btn-color: #64748b;
+  --subtitle-color: #607089;
+  --overlay: rgba(15, 23, 42, 0.55);
+  --shadow-color: rgba(0, 0, 0, 0.15);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --border: #243056;
-    --sidebar-bg: #0f1630;
-    --page-bg: #0b1020;
-    --navbar-bg: #0d1328;
-    --text-main: #e3e8ff;
-    --text-soft: #8d9ac7;
-    --active-bg: #1f2a55;
-    --hover-bg: #19234a;
-    --icon-btn-bg: #1b2650;
-    --icon-btn-color: #9db4ff;
-    --subtitle-color: #7aa2ff;
-    --table-head-bg: #17224a;
-    --table-head-color: #9db4ff;
-    --overlay: rgba(2, 4, 14, 0.75);
-    --shadow-color: rgba(0, 0, 0, 0.65);
-    --green: #3ddc97;
-    --orange: #ffb067;
+    --border: #2b2f38;
+    --sidebar-bg: #171a20;
+    --page-bg: #0f1115;
+    --navbar-bg: #12141a;
+    --text-main: #e6e8ee;
+    --text-soft: #9aa3b2;
+    --active-bg: #2b2118;
+    --hover-bg: #232832;
+    --icon-btn-bg: #2b2f38;
+    --icon-btn-color: #aab3c2;
+    --subtitle-color: #8fa3c0;
+    --overlay: rgba(0, 0, 0, 0.7);
+    --shadow-color: rgba(0, 0, 0, 0.6);
   }
 }
 :root[data-theme=light] {
-  --border: #e6d9c3;
-  --sidebar-bg: #fffdf8;
-  --page-bg: #fbf6ee;
-  --navbar-bg: #fff7e8;
-  --text-main: #3b3126;
-  --text-soft: #8a7a64;
-  --active-bg: #ffe7c7;
-  --hover-bg: #f6ecda;
-  --icon-btn-bg: #f1e6d2;
-  --icon-btn-color: #8a6b3f;
-  --subtitle-color: #9a6b2f;
-  --table-head-bg: #f3e6cc;
-  --table-head-color: #5a4528;
-  --overlay: rgba(59, 49, 38, 0.55);
-  --shadow-color: rgba(120, 90, 50, 0.18);
-  --green: #2bac73;
-  --orange: #ff914d;
+  --border: #ececf2;
+  --sidebar-bg: #ffffff;
+  --page-bg: #ffffff;
+  --navbar-bg: #f5f5f5;
+  --text-main: #23262f;
+  --text-soft: #6b7280;
+  --active-bg: #fff2e8;
+  --hover-bg: #f7f7fa;
+  --icon-btn-bg: #f2f3f5;
+  --icon-btn-color: #64748b;
+  --subtitle-color: #607089;
+  --overlay: rgba(15, 23, 42, 0.55);
+  --shadow-color: rgba(0, 0, 0, 0.15);
 }
 
 :root[data-theme=dark] {
-  --border: #243056;
-  --sidebar-bg: #0f1630;
-  --page-bg: #0b1020;
-  --navbar-bg: #0d1328;
-  --text-main: #e3e8ff;
-  --text-soft: #8d9ac7;
-  --active-bg: #1f2a55;
-  --hover-bg: #19234a;
-  --icon-btn-bg: #1b2650;
-  --icon-btn-color: #9db4ff;
-  --subtitle-color: #7aa2ff;
-  --table-head-bg: #17224a;
-  --table-head-color: #9db4ff;
-  --overlay: rgba(2, 4, 14, 0.75);
-  --shadow-color: rgba(0, 0, 0, 0.65);
-  --green: #3ddc97;
-  --orange: #ffb067;
+  --border: #2b2f38;
+  --sidebar-bg: #171a20;
+  --page-bg: #0f1115;
+  --navbar-bg: #12141a;
+  --text-main: #e6e8ee;
+  --text-soft: #9aa3b2;
+  --active-bg: #2b2118;
+  --hover-bg: #232832;
+  --icon-btn-bg: #2b2f38;
+  --icon-btn-color: #aab3c2;
+  --subtitle-color: #8fa3c0;
+  --overlay: rgba(0, 0, 0, 0.7);
+  --shadow-color: rgba(0, 0, 0, 0.6);
 }
 
 /* Bulma Utilities */
@@ -22930,31 +22916,6 @@ has-background-danger.is-hoverable:active {
 
 #fullscreenBtn {
   border: none;
-}
-
-:root[data-theme=light] {
-  --bulma-scheme-h: 34;
-  --bulma-scheme-s: 38%;
-}
-
-:root[data-theme=dark] {
-  --bulma-scheme-h: 226;
-  --bulma-scheme-s: 42%;
-}
-
-html,
-body {
-  background-color: var(--page-bg);
-  color: var(--text-main);
-}
-
-:root .navbar {
-  background-color: var(--navbar-bg);
-}
-
-:root .table thead th {
-  background-color: var(--table-head-bg);
-  color: var(--table-head-color);
 }
 
 /* =========================

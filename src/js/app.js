@@ -1,11 +1,11 @@
 import { mountNavbar } from "./components/navbar.js";
 import { initRouter } from "./router.js";
 import { routes } from "./routes.js";
-import { t } from "./i18n/i18n.js";
+import { initTheme } from "./i18n/theme.js";
 
-mountNavbar(document.getElementById("navbar"));
+initTheme();
 
-const footer = document.getElementById("footer");
-if (footer) footer.textContent = t("footer");
+const navbarRoot = document.getElementById("navbar");
+mountNavbar(navbarRoot);
 
 initRouter(routes);

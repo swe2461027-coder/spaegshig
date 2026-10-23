@@ -1,33 +1,21 @@
-import { routes } from "./routes.js";
+export function initRouter(routes) {
+  function renderRoute() {
+    const hash = window.location.hash || "#/overview";
+    const page = routes[hash];
 
-const DEFAULT_ROUTE = "#/overview";
-
-function setActiveLink(hash) {
-  document.querySelectorAll("nav a").forEach((a) => {
-    const active = a.getAttribute("href") === hash;
-    a.classList.toggle("is-primary", active);
-    a.classList.toggle("is-light", !active);
-  });
-}
-
-export function renderRoute() {
-  const hash = window.location.hash || DEFAULT_ROUTE;
-  const page = routes[hash] || routes["#/404"];
-
-  try {
-    page();
-  } catch (error) {
-    document.getElementById("app").innerHTML = `
-      <section class="section"><div class="container">
-        <div class="notification is-danger">Алдаа: ${error.message}</div>
-      </div></section>`;
-    console.error(error);
+    if (page) {
+      page();
+    } else {
+      const notFound = routes["#/404"];
+      if (notFound) {
+        notFound();
+      }
+    }
   }
 
-  setActiveLink(hash);
-}
+  // Хуудас анх ачаалагдахад renderRoute() ажиллана
+  window.addEventListener("load", renderRoute);
 
-export function initRouter() {
+  // URL-ийн # хэсэг өөрчлөгдөх бүрд renderRoute() дахин ажиллана
   window.addEventListener("hashchange", renderRoute);
-  renderRoute();
 }

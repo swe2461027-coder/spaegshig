@@ -1,32 +1,12 @@
 @use "sass:color";
 
+// variables
 $primaryColor: #2bac73;
+$primaryColorDark: color.scale($primaryColor, $lightness: -15%);
+
 $secondaryColor: #ff914d;
-$dark: #1f6b3f;
-$mid: #2f8a52;
+$secondaryColorDark: color.scale($secondaryColor, $lightness: -15%);
 
-<<<<<<< HEAD
-@import "bulma/bulma";
-
-// ===== Суурь =====
-body {
-  background: #f3f5f3;
-  color: #333;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-main {
-  flex: 1;
-}
-
-// ===== Header =====
-.app-header {
-  background: linear-gradient(135deg, $dark, $mid);
-  color: #fff;
-  padding: 1.5rem 0 1.25rem;
-=======
 // Light / Dark загварын өнгөний хувьсагчид (ЗӨВХӨН өнгө өөрчлөгдөнө)
 //   Light = дулаан cream / элсэн өнгө
 //   Dark  = гүн хөх (midnight navy)
@@ -75,54 +55,26 @@ main {
   --pink: #ff6f91;
 
   @include light-vars;
->>>>>>> 2979520 (ajil2)
 }
 
-.app-header-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.app-brand {
-  color: #fff;
-
-  &:hover {
-    color: #fff;
+// JS ажиллахгүй (data-theme байхгүй) үед системийн тохиргоог дагана
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    @include dark-vars;
   }
 }
 
-.app-brand-title {
-  font-size: 2rem;
-  font-weight: 800;
-  line-height: 1.15;
-  color: #fff;
+// JS-ээр сонгосон загвар (light | dark; auto бол системээс тооцоолж энд тавина)
+:root[data-theme="light"] {
+  @include light-vars;
 }
 
-.app-brand-sub {
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.85);
-  margin-top: 0.15rem;
+:root[data-theme="dark"] {
+  @include dark-vars;
 }
 
-.app-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: 1.25rem;
-}
+@import "../../node_modules/bulma/bulma";
 
-<<<<<<< HEAD
-.app-pill {
-  background: rgba(255, 255, 255, 0.18);
-  color: #fff;
-  font-weight: 700;
-  font-size: 0.9rem;
-  padding: 0.5rem 1.15rem;
-  border-radius: 999px;
-  transition: background 0.15s;
-=======
 @import "./components/buttons";
 @import "./components/navbar";
 @import "./layouts/sidebarPageLayout";
@@ -130,77 +82,134 @@ main {
 @import "./layouts/pageTableContentsLayout";
 @import "./components/imageModal";
 @import "./components/themeColors"; // Light / Dark өнгө (зөвхөн өнгө, хамгийн сүүлд)
->>>>>>> 2979520 (ajil2)
 
-  &:hover {
-    background: rgba(255, 255, 255, 0.32);
-    color: #fff;
+// Mobile (<768px) → Sidebar = slide menu (hidden → open)
+// Tablet (≤1023px) → зөвхөн хэмжээ багасгана
+// Desktop (≥769px) → Sidebar = байнга харагдана (static)
+
+/* =========================
+   DESKTOP (>=769px)
+========================= */
+@media screen and (min-width: 769px) {
+  .app-mobile-sidebar,
+  .app-sidebar-mobile-head {
+    /* Mobile-д зориулсан элементүүдийг нуух */
+    display: none;
   }
 
-  &.is-active {
-    background: #fff;
-    color: $dark;
+  .app-sidebar {
+    /* Sidebar-г буцааж хэвийн layout-д оруулна */
+    position: static;
+
+    /* translate animation-г устгана */
+    transform: none;
+
+    height: auto;
+
+    /* Mobile shadow-г арилгана */
+    box-shadow: none;
   }
 }
 
-.app-lang {
-  flex-shrink: 0;
-  padding: 0.35rem 0.9rem;
-}
+/* =========================
+   TABLET (<=1024px)
+========================= */
+@media screen and (max-width: 1023px) {
+  // .app-main-content {
+  //   padding: 2rem 2rem 2.5rem; /* Desktop-оос арай бага padding */
+  // }
 
-// ===== Агуулга =====
-.page-title {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #2d3436;
-  margin-bottom: 0.5rem;
-}
-
-.page-text {
-  color: #666;
-  margin-bottom: 1.5rem;
-}
-
-.stat-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 1rem;
-}
-
-.stat-card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 1.25rem 1.5rem;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
-}
-
-.stat-number {
-  font-size: 2rem;
-  font-weight: 800;
-  color: $dark;
-  line-height: 1.2;
-}
-
-.stat-label {
-  color: #666;
-  font-size: 0.95rem;
-}
-
-// ===== Footer =====
-.app-footer {
-  text-align: center;
-  color: #888;
-  font-size: 0.9rem;
-  padding: 2rem 1rem;
-}
-
-// ===== Утас =====
-@media screen and (max-width: 600px) {
-  .app-brand-title {
-    font-size: 1.4rem;
+  .app-title {
+    line-height: 1.1;
+    margin-bottom: 0.9rem;
   }
 
-  .app-brand-sub {
-    font-size: 0.85rem;
+  .app-subtitle {
+    margin-bottom: 2rem;
+  }
+
+  .app-tbl {
+    font-size: 0.9rem;
+  }
+}
+
+/* =========================
+   MOBILE (<=768px)
+========================= */
+@media screen and (max-width: 768px) {
+  .app-shell {
+    display: block; /* Sidebar + main layout-ийг stack болгоно */
+  }
+
+  .app-mobile-sidebar {
+    display: block; /* Mobile дээр гарч ирэх ↪ button */
+  }
+
+  .app-sidebar {
+    display: block;
+    position: fixed; /* Sidebar-г fixed болгож slide menu болгоно */
+    top: 0;
+    left: 0;
+    width: 320px;
+    max-width: 85vw;
+    min-width: unset;
+    height: 100vh;
+    z-index: 40;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border);
+    border-bottom: 0;
+    padding: 1rem 1rem 2rem;
+    overflow-y: auto;
+    /* Sidebar-г default үед нуух (зүүн тийш гаргана) */
+    transform: translateX(-100%);
+    transition: transform 0.28s ease;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.14);
+  }
+
+  .app-sidebar.is-open {
+    transform: translateX(0); /* Нээгдэх үед буцааж харуулна */
+  }
+
+  .app-sidebar-mobile-head {
+    /* Close button байрлах хэсэг */
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.75rem;
+  }
+
+  // .app-main-content {
+  //   /* Mobile дээр padding багасгана */
+  //   padding: 1.25rem 1rem 2rem;
+  // }
+
+  .app-title {
+    font-size: 1.65rem;
+    line-height: 1.15;
+  }
+
+  .app-subtitle {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1.75rem;
+  }
+  .app-tbl {
+    font-size: 0.7rem;
+  }
+}
+
+/* =========================
+   SMALL MOBILE (<=480px)
+========================= */
+@media screen and (max-width: 480px) {
+  // .app-main-content {
+  //   padding: 1rem 0.9rem 1.5rem;
+  // }
+
+  .app-title {
+    font-size: 1.45rem;
+  }
+
+  .app-subtitle {
+    font-size: 0.95rem;
   }
 }
