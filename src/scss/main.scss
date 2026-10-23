@@ -5,6 +5,7 @@ $secondaryColor: #ff914d;
 $dark: #1f6b3f;
 $mid: #2f8a52;
 
+<<<<<<< HEAD
 @import "bulma/bulma";
 
 // ===== Суурь =====
@@ -25,6 +26,56 @@ main {
   background: linear-gradient(135deg, $dark, $mid);
   color: #fff;
   padding: 1.5rem 0 1.25rem;
+=======
+// Light / Dark загварын өнгөний хувьсагчид (ЗӨВХӨН өнгө өөрчлөгдөнө)
+//   Light = дулаан cream / элсэн өнгө
+//   Dark  = гүн хөх (midnight navy)
+@mixin light-vars {
+  --border: #e6d9c3;
+  --sidebar-bg: #fffdf8;
+  --page-bg: #fbf6ee;
+  --navbar-bg: #fff7e8;
+  --text-main: #3b3126;
+  --text-soft: #8a7a64;
+  --active-bg: #ffe7c7;
+  --hover-bg: #f6ecda;
+  --icon-btn-bg: #f1e6d2;
+  --icon-btn-color: #8a6b3f;
+  --subtitle-color: #9a6b2f;
+  --table-head-bg: #f3e6cc;
+  --table-head-color: #5a4528;
+  --overlay: rgba(59, 49, 38, 0.55);
+  --shadow-color: rgba(120, 90, 50, 0.18);
+  --green: #2bac73;
+  --orange: #ff914d;
+}
+
+@mixin dark-vars {
+  --border: #243056;
+  --sidebar-bg: #0f1630;
+  --page-bg: #0b1020;
+  --navbar-bg: #0d1328;
+  --text-main: #e3e8ff;
+  --text-soft: #8d9ac7;
+  --active-bg: #1f2a55;
+  --hover-bg: #19234a;
+  --icon-btn-bg: #1b2650;
+  --icon-btn-color: #9db4ff;
+  --subtitle-color: #7aa2ff;
+  --table-head-bg: #17224a;
+  --table-head-color: #9db4ff;
+  --overlay: rgba(2, 4, 14, 0.75);
+  --shadow-color: rgba(0, 0, 0, 0.65);
+  --green: #3ddc97;
+  --orange: #ffb067;
+}
+
+:root {
+  --sidebar-width: clamp(280px, 22vw, 340px); // Sidebar-ийн өргөн (280px-340px хооронд, дэлгэцийн 22%-ийг эзэлнэ)
+  --pink: #ff6f91;
+
+  @include light-vars;
+>>>>>>> 2979520 (ajil2)
 }
 
 .app-header-top {
@@ -62,6 +113,7 @@ main {
   margin-top: 1.25rem;
 }
 
+<<<<<<< HEAD
 .app-pill {
   background: rgba(255, 255, 255, 0.18);
   color: #fff;
@@ -70,6 +122,15 @@ main {
   padding: 0.5rem 1.15rem;
   border-radius: 999px;
   transition: background 0.15s;
+=======
+@import "./components/buttons";
+@import "./components/navbar";
+@import "./layouts/sidebarPageLayout";
+@import "./components/sidebarMenuList";
+@import "./layouts/pageTableContentsLayout";
+@import "./components/imageModal";
+@import "./components/themeColors"; // Light / Dark өнгө (зөвхөн өнгө, хамгийн сүүлд)
+>>>>>>> 2979520 (ajil2)
 
   &:hover {
     background: rgba(255, 255, 255, 0.32);

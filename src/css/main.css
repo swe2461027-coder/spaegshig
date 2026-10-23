@@ -1,4 +1,90 @@
 @charset "UTF-8";
+<<<<<<< HEAD
+=======
+:root {
+  --sidebar-width: clamp(280px, 22vw, 340px);
+  --pink: #ff6f91;
+  --border: #e6d9c3;
+  --sidebar-bg: #fffdf8;
+  --page-bg: #fbf6ee;
+  --navbar-bg: #fff7e8;
+  --text-main: #3b3126;
+  --text-soft: #8a7a64;
+  --active-bg: #ffe7c7;
+  --hover-bg: #f6ecda;
+  --icon-btn-bg: #f1e6d2;
+  --icon-btn-color: #8a6b3f;
+  --subtitle-color: #9a6b2f;
+  --table-head-bg: #f3e6cc;
+  --table-head-color: #5a4528;
+  --overlay: rgba(59, 49, 38, 0.55);
+  --shadow-color: rgba(120, 90, 50, 0.18);
+  --green: #2bac73;
+  --orange: #ff914d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --border: #243056;
+    --sidebar-bg: #0f1630;
+    --page-bg: #0b1020;
+    --navbar-bg: #0d1328;
+    --text-main: #e3e8ff;
+    --text-soft: #8d9ac7;
+    --active-bg: #1f2a55;
+    --hover-bg: #19234a;
+    --icon-btn-bg: #1b2650;
+    --icon-btn-color: #9db4ff;
+    --subtitle-color: #7aa2ff;
+    --table-head-bg: #17224a;
+    --table-head-color: #9db4ff;
+    --overlay: rgba(2, 4, 14, 0.75);
+    --shadow-color: rgba(0, 0, 0, 0.65);
+    --green: #3ddc97;
+    --orange: #ffb067;
+  }
+}
+:root[data-theme=light] {
+  --border: #e6d9c3;
+  --sidebar-bg: #fffdf8;
+  --page-bg: #fbf6ee;
+  --navbar-bg: #fff7e8;
+  --text-main: #3b3126;
+  --text-soft: #8a7a64;
+  --active-bg: #ffe7c7;
+  --hover-bg: #f6ecda;
+  --icon-btn-bg: #f1e6d2;
+  --icon-btn-color: #8a6b3f;
+  --subtitle-color: #9a6b2f;
+  --table-head-bg: #f3e6cc;
+  --table-head-color: #5a4528;
+  --overlay: rgba(59, 49, 38, 0.55);
+  --shadow-color: rgba(120, 90, 50, 0.18);
+  --green: #2bac73;
+  --orange: #ff914d;
+}
+
+:root[data-theme=dark] {
+  --border: #243056;
+  --sidebar-bg: #0f1630;
+  --page-bg: #0b1020;
+  --navbar-bg: #0d1328;
+  --text-main: #e3e8ff;
+  --text-soft: #8d9ac7;
+  --active-bg: #1f2a55;
+  --hover-bg: #19234a;
+  --icon-btn-bg: #1b2650;
+  --icon-btn-color: #9db4ff;
+  --subtitle-color: #7aa2ff;
+  --table-head-bg: #17224a;
+  --table-head-color: #9db4ff;
+  --overlay: rgba(2, 4, 14, 0.75);
+  --shadow-color: rgba(0, 0, 0, 0.65);
+  --green: #3ddc97;
+  --orange: #ffb067;
+}
+
+>>>>>>> 2979520 (ajil2)
 /* Bulma Utilities */
 :root {
   --bulma-control-radius: var(--bulma-radius);
@@ -22712,11 +22798,57 @@ main {
   font-size: 0.95rem;
 }
 
+<<<<<<< HEAD
 .app-footer {
   text-align: center;
   color: #888;
   font-size: 0.9rem;
   padding: 2rem 1rem;
+=======
+:root[data-theme=light] {
+  --bulma-scheme-h: 34;
+  --bulma-scheme-s: 38%;
+}
+
+:root[data-theme=dark] {
+  --bulma-scheme-h: 226;
+  --bulma-scheme-s: 42%;
+}
+
+html,
+body {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+}
+
+:root .navbar {
+  background-color: var(--navbar-bg);
+}
+
+:root .table thead th {
+  background-color: var(--table-head-bg);
+  color: var(--table-head-color);
+}
+
+/* =========================
+   DESKTOP (>=769px)
+========================= */
+@media screen and (min-width: 769px) {
+  .app-mobile-sidebar,
+  .app-sidebar-mobile-head {
+    /* Mobile-д зориулсан элементүүдийг нуух */
+    display: none;
+  }
+  .app-sidebar {
+    /* Sidebar-г буцааж хэвийн layout-д оруулна */
+    position: static;
+    /* translate animation-г устгана */
+    transform: none;
+    height: auto;
+    /* Mobile shadow-г арилгана */
+    box-shadow: none;
+  }
+>>>>>>> 2979520 (ajil2)
 }
 
 @media screen and (max-width: 600px) {

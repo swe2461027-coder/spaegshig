@@ -1,0 +1,22 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.app-sidebar-mobile-head {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+  .app-sidebar-mobile-head {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,28 @@
+// Light / Dark загварын ӨНГӨ ганц. Фонт, хэлбэр, байрлал, хэмжээнд хүрэхгүй.
+
+// Bulma-ийн бүх саарал өнгийг (хүснэгт, input, border, текст) нэг өнгөний
+// аймагт (hue) оруулж, загвар бүрийг бүхэлд нь өөр өнгөний мэдрэмжтэй болгоно.
+:root[data-theme="light"] {
+  --bulma-scheme-h: 34;
+  --bulma-scheme-s: 38%;
+}
+
+:root[data-theme="dark"] {
+  --bulma-scheme-h: 226;
+  --bulma-scheme-s: 42%;
+}
+
+html,
+body {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+}
+
+:root .navbar {
+  background-color: var(--navbar-bg);
+}
+
+:root .table thead th {
+  background-color: var(--table-head-bg);
+  color: var(--table-head-color);
+}
