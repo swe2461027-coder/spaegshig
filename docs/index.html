@@ -10,10 +10,9 @@
         (function () {
             try {
                 var p = localStorage.getItem("theme");
-                if (p !== "light" && p !== "dark") p = "auto";
-                var dark = p === "dark" || (p === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+                if (p !== "light" && p !== "dark") p = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
                 var r = document.documentElement;
-                r.setAttribute("data-theme", dark ? "dark" : "light");
+                r.setAttribute("data-theme", p);
                 r.setAttribute("data-theme-pref", p);
             } catch (e) { }
         })();
@@ -29,6 +28,8 @@
     <main>
         <div id="app"></div>
     </main>
+
+    <div id="footer"></div>
 
     <script type="module" src="./js/app.js"></script>
 </body>

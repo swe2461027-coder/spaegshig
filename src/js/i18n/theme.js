@@ -1,34 +1,28 @@
-/* Загвар (theme): light | dark | auto
-   auto бол компьютер/утасны үйлдлийн системийн тохиргоог дагана. */
+/* Загвар (theme): light | dark
+   Хэрэглэгч өмнө нь сонголт хийгээгүй бол анх удаа системийн тохиргоогоор эхэлнэ. */
 
 const STORAGE_KEY = "theme";
-const DEFAULT_THEME = "auto";
-export const THEMES = ["light", "dark", "auto"];
+export const THEMES = ["light", "dark"];
 
 const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
-// Хадгалагдсан сонголтыг авна (light | dark | auto)
+// Хадгалагдсан сонголтыг авна. Байхгүй бол системийн тохиргоогоор анхны утгыг тодорхойлно.
 export function getThemePreference() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    return THEMES.includes(saved) ? saved : DEFAULT_THEME;
+    if (THEMES.includes(saved)) return saved;
   } catch {
-    return DEFAULT_THEME;
+    /* localStorage байхгүй бол доорх анхны утгыг ашиглана */
   }
+  return darkQuery.matches ? "dark" : "light";
 }
 
-// Бодитоор ашиглагдах загвар: auto бол системийнхээс хамаарна
-function resolveTheme(preference) {
-  if (preference === "auto") return darkQuery.matches ? "dark" : "light";
-  return preference;
-}
-
-// <html data-theme="light|dark" data-theme-pref="light|dark|auto">
+// <html data-theme="light|dark" data-theme-pref="light|dark">
 export function applyTheme() {
-  const preference = getThemePreference();
+  const theme = getThemePreference();
   const root = document.documentElement;
-  root.setAttribute("data-theme", resolveTheme(preference));
-  root.setAttribute("data-theme-pref", preference);
+  root.setAttribute("data-theme", theme);
+  root.setAttribute("data-theme-pref", theme);
 }
 
 export function setThemePreference(preference) {
@@ -38,13 +32,12 @@ export function setThemePreference(preference) {
   } catch {
     /* хадгалах боломжгүй бол зөвхөн энэ удаагийн сонголт хүчинтэй */
   }
-  applyTheme();
+  const root = document.documentElement;
+  root.setAttribute("data-theme", preference);
+  root.setAttribute("data-theme-pref", preference);
 }
 
-// Апп эхлэхэд нэг удаа дуудна. auto үед системийн тохиргоо өөрчлөгдвөл шууд солигдоно.
+// Апп эхлэхэд нэг удаа дуудна.
 export function initTheme() {
   applyTheme();
-  darkQuery.addEventListener("change", () => {
-    if (getThemePreference() === "auto") applyTheme();
-  });
 }
