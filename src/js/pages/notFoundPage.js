@@ -1,13 +1,11 @@
-import { renderPageLayout } from "../layouts/pageLayout.js";
-
-export function renderNotFoundPage() {
-  const app = document.getElementById("app");
-
-  app.innerHTML = renderPageLayout({
-    id: "notFound",
-    title: "Not Found",
-    content: `
-      <p>Welcome to the Not Found page.</p>
-    `,
-  });
+export function renderNotFoundPage({ txt }) {
+  return `
+    <section class="ll-section">
+      <div class="ll-container ll-empty-state">
+        <h1>404</h1>
+        <p>${txt.t('noResults')}</p>
+        <a href="#/" class="ll-btn ll-btn--primary">${txt.t('navOverview')}</a>
+      </div>
+    </section>
+  `;
 }

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "whisky-guide",
+    "image": "./img/guides/whisky-tasting.jpg",
+    "title": {
+      "mn": "Сингл Малт Вискиний Амталгааны Урлаг",
+      "en": "The Art of Single Malt Whisky Tasting",
+      "ko": "싱글 몰트 위스키 테이스팅의 미학"
+    },
+    "summary": {
+      "mn": "Гленкэрн хундага сонгох, оргилуун болон цэвэр ус дусааж үнэрийг нээх гарын авлага.",
+      "en": "How to use a Glencairn glass and unlock hidden aromatics with pure spring water.",
+      "ko": "글렌캐런 글라스 사용법 및 생수 한 방울로 위스키의 향을 여는 가이드."
+    },
+    "content": {
+      "mn": "1. Хундага сонголт\nАлтанзул (tulip) хэлбэртэй Glencairn эсвэл төстэй хундага хэрэглээрэй. Өргөн ёроол + нарийн амсар нь үнэрийг төвлөрүүлж, спиртийн хурц мэдрэмжийг бууруулна. Энгийн өндөр шот хундагаар амталбал үнэр алдагдана.\n\n2. Өнгө ба тунгалаг байдал\nГэрэлд тусган харна. Цайвар сүрлэн өнгө → бурбон/шинэ царс торх. Гүн хув, хулсан өнгө → шерри эсвэл удаан боловсорсон торх. Маш бараан өнгө заримдаа карамель нэмсэн байж болно.\n\n3. Үнэрлэх (Nosing)\nХундагыг хамараас 2–3 см зайд барьж, амаа бага зэрэг нээлттэй үнэрлэнэ. Эхлээд жимс (алим, хатаасан чангаанз), дараа нь ваниль, царс, амттан, утаа зэргийг ялгана. Өндөр ABV (43%+) үед шууд гүн амьсгалахаас зайлсхий.\n\n4. Ус дусаах\nТасалгааны температуртай цэвэр ус (Bonaqua, ARA гэх мэт) 2–4 дусал нэмнэ. Гадаргын хурцадмал байдал буурч, эфир болон жимсний үнэр илүү тодорно. Хэт их ус нэмбэл амт нимгэрнэ.\n\n5. Амталгаа\nЖижиг уухаар амсаж, хэлний бүх хэсгээр мэдэрнэ. Эхний мэдрэмж (чимэг), гол бие (vanilla, жимс, халуун ногоо), төгсгөл (царс, шоколад, утаа) гэж ангилна. Амталсны дараа хундаганд үлдсэн үнэрийг дахин ажиглаарай.\n\n6. Практик зөвлөмж\n• Нэг удаад 2–3 төрлөөс илүүг зэрэг бүү амтал\n• Кофе, хүчтэй тамхины дараа амталгаа хийхээс зайлсхий\n• 21+ нас, хэтрүүлэн хэрэглэхгүй байх",
+      "en": "1. Glassware\nUse a tulip-shaped Glencairn or similar glass. The wide bowl and narrow rim concentrate aromas and soften alcohol sharpness. A straight shot glass loses most of the nose.\n\n2. Colour\nHold against light. Pale straw often means bourbon/new oak casks; deep amber or mahogany often means sherry casks or longer ageing.\n\n3. Nosing\nHold the glass 2–3 cm from your nose with lips slightly parted. Look for fruit, vanilla, oak, spice, smoke. Avoid deep sniffs on high-ABV whisky.\n\n4. Water\nAdd 2–4 drops of room-temperature still water (e.g. Bonaqua, ARA). This opens esters and fruit notes. Too much water thins the body.\n\n5. Taste\nTake a small sip and note arrival, mid-palate, and finish. Re-nose the empty glass afterward.\n\n6. Practical tips\n• Taste 2–3 expressions max in one sitting\n• Avoid strong coffee or smoking right before\n• Drink responsibly, 21+",
+      "ko": "1. 글라스\n튤립형 글렌캐런 잔을 사용하세요. 향이 모이고 알코올 자극이 줄어듭니다.\n\n2. 색\n빛에 비춰 보세요. 밝은 밀짚색은 버번/신 오크, 진한 호박색은 셰리 캐스크나 장기 숙성을 암시합니다.\n\n3. 노징\n코에서 2–3cm 떨어뜨리고 입을 살짝 벌린 채 향을 맡습니다.\n\n4. 가수\n상온의 생수 2–4방울을 넣으면 과일·에스터 향이 열립니다.\n\n5. 테이스팅\n소량 머금고 초반·중반·피니시를 구분합니다.\n\n6. 주의\n한 번에 2–3종만, 책임 있는 음주(21+)."
+    }
+  },
+  {
+    "id": "wine-pairing",
+    "image": "./img/guides/wine-pairing.jpg",
+    "title": {
+      "mn": "Дарс ба Хоолны Төгс Зохицол",
+      "en": "Wine Temperature & Culinary Pairing",
+      "ko": "와인 서빙 온도와 미식 페어링 가이드"
+    },
+    "summary": {
+      "mn": "Улаан, цагаан болон оргилуун дарсыг хэдэн хэмд хөргөж, ямар хоолтой хослуулах вэ?",
+      "en": "Master optimal serving temperatures (6°C–18°C), decanting times, and classic food pairings.",
+      "ko": "레드, 화이트, 스파클링 와인의 최적 서빙 온도(6°C~18°C) 및 페어링 노하우."
+    },
+    "content": {
+      "mn": "1. Үйлчлэх температур\n• Оргилуун дарс (Champagne, Prosecco): 6–8°C. Хэт хүйтэн бол үнэр хаагдана, дулаан бол хий хурдан алдана.\n• Цагаан / розе: 8–12°C. Хөнгөн Sauvignon Blanc илүү хүйтэн, хүнд Chardonnay бага зэрэг дулаан.\n• Хөнгөн улаан (Pinot Noir): 12–14°C.\n• Бүтэн биетэй улаан (Cabernet, Bordeaux загвар): 16–18°C. Хөргөгчнөөс шууд биш, 15–20 минутын өмнө гаргана.\n\n2. Декантаци\nЗалуу, таннин ихтэй улаан дарсыг 30–60 минут агаарт нээхэд амт зөөлөрнө. Хуучин, нарийн дарс дэндүү удаан деканталбал үнэр алдагдана.\n\n3. Хоолтой хослуулалт\n• Оргилуун → далайн гаралтай, зөөлөн бяслаг, хүчитгэлгүй зууш\n• Хуурай цагаан → загас, тахиа, ногооны салат\n• Улаан Cabernet / Merlot загвар → үхрийн стейк, хурга, хатуу бяслаг\n• Чихэртэй / dessert wine → жимсний амттан, шоколад (дарснаас илүү чихэрлэг биш байх)\n\n4. Монгол орчны зөвлөмж\nӨрөөний температур өндөр үед улаан дарсыг 10–15 минут хөргөгчинд байлгаад гаргавал илүү тохиромжтой. Оргилуун дарсыг мөсөн саванд 20–30 минут хөргөнө.\n\n5. Хадгалалт\nНээсэн цагаан/оргилуун: хөргөгчинд 1–3 хоног. Улаан: 1–2 хоног, бөглөөтэй. Гэрэл, чичиргээнээс хол байлга.",
+      "en": "1. Serving temperature\n• Sparkling: 6–8°C\n• White / rosé: 8–12°C\n• Light red: 12–14°C\n• Full red: 16–18°C\n\n2. Decanting\nYoung tannic reds: 30–60 minutes. Fragile old wines: shorter.\n\n3. Pairing\n• Sparkling → seafood, soft cheese\n• Dry white → fish, chicken, salads\n• Cabernet-style red → steak, hard cheese\n• Dessert wine → fruit desserts (wine should be sweeter than the dish)\n\n4. Storage after opening\nWhites/sparkling: fridge 1–3 days. Reds: 1–2 days, corked, away from light.",
+      "ko": "1. 서빙 온도\n스파클링 6–8°C, 화이트 8–12°C, 라이트 레드 12–14°C, 풀바디 레드 16–18°C.\n\n2. 디캔팅\n탄닌이 강한 젊은 레드는 30–60분.\n\n3. 페어링\n스파클링–해산물, 화이트–생선/샐러드, 카베르네 스타일–스테이크/하드 치즈.\n\n4. 개봉 후 보관\n화이트/스파클링 1–3일(냉장), 레드 1–2일."
+    }
+  },
+  {
+    "id": "highball-cocktails",
+    "image": "./img/guides/cocktails.jpg",
+    "title": {
+      "mn": "Хайбол ба Сэргээх Коктейль Найруулах Жор",
+      "en": "Highball & Refreshing Cocktail Recipes",
+      "ko": "하이볼 & 상큼 칵테일 레시피"
+    },
+    "summary": {
+      "mn": "Оргилуун ус, Кока-Кола, Пепси болон жимсний шүүс ашиглан гэртээ хялбар коктейль бэлтгэх арга.",
+      "en": "Craft crisp Whisky Highballs, Cuba Libres, and Soju Fruit Coolers using sparkling water, cola, and juice.",
+      "ko": "탄산수, 콜라, 오렌지 주스로 만드는 하이볼·쿨러 레시피."
+    },
+    "content": {
+      "mn": "Ерөнхий дүрэм\n• Мөсийг эхлээд хийж, шингэнийг дараа нь хийнэ\n• Оргилуун ус / колагыг хөргөсөн байх\n• Хутгахдаа халбагаар зөөлөн, хийг бүү алд\n\n1. Whisky Highball\n• 45 мл виски (Жак Даниелс, Макаллан гэх мэт)\n• 120–150 мл хүйтэн оргилуун ус\n• Нимбэгний хальс эсвэл нимбэгний зүсмэл\n• Том мөс\nАрга: Мөс + виски → оргилуун ус → хальс. Хутгахгүй эсвэл нэг удаа зөөлөн.\n\n2. Whisky / Rum Cola (Cuba Libre загвар)\n• 50 мл виски эсвэл ром\n• 150 мл хүйтэн Coca-Cola эсвэл Pepsi\n• Лайм эсвэл нимбэг 1 зүсмэл\n• Мөс\nЛаймыг шахаж хийвэл илүү сэргээнэ.\n\n3. Soju Citrus Cooler\n• 60 мл сөжү (Илпүм Жинро гэх мэт)\n• 100 мл 100% жүржийн шүүс\n• 60 мл оргилуун ус\n• Мөс, жүржийн зүсмэл\n\n4. Family Soft Spritz (0% спирт)\n• 100 мл жүржийн эсвэл олон жимсний шүүс\n• 100 мл оргилуун ус\n• 50 мл Bonaqua / ARA цэвэр ус (хүсвэл)\n• Мөс, жимсний чимэглэл\nГэр бүлийн ширээ, жолооч нарт тохиромжтой.\n\n5. Аюулгүй байдал\n• Нэг оройд хэд хэдэн хүчтэй коктейль бүү уу\n• Жолоо барихын өмнө согтууруулах ундаа бүү хэрэглэ\n• 21-ээс доош насныханд архи агуулсан ундаа өгөхгүй",
+      "en": "Basics\n• Ice first, liquids second\n• Keep sparkling water and cola well chilled\n• Stir gently so you do not kill the bubbles\n\n1. Whisky Highball — 45ml whisky + 120–150ml sparkling water + lemon + ice\n2. Whisky Cola — 50ml whisky + 150ml cold cola + lime + ice\n3. Soju Citrus Cooler — 60ml soju + 100ml orange juice + 60ml sparkling water + ice\n4. Zero-alcohol Spritz — 100ml juice + 100ml sparkling water + ice\n\nDrink responsibly. Never drink and drive. 21+ for alcohol.",
+      "ko": "기본\n얼음 먼저, 탄산은 차갑게, 살살 저어 기포를 유지합니다.\n\n1. 위스키 하이볼 — 위스키 45ml + 탄산수 120–150ml + 레몬\n2. 위스키 콜라 — 위스키 50ml + 콜라 150ml + 라임\n3. 소주 시트러스 쿨러 — 소주 60ml + 오렌지 주스 100ml + 탄산수 60ml\n4. 무알코올 스프리츠 — 주스 100ml + 탄산수 100ml\n\n책임 있는 음주, 음주운전 금지, 21+."
+    }
+  }
+]

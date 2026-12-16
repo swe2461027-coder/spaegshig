@@ -1,21 +1,35 @@
-export function initRouter(routes) {
-  function renderRoute() {
-    const hash = window.location.hash || "#/overview";
-    const page = routes[hash];
+import { ROUTES } from './routes.js';
 
-    if (page) {
-      page();
-    } else {
-      const notFound = routes["#/404"];
-      if (notFound) {
-        notFound();
-      }
-    }
+export class Router {
+  constructor(onRouteChange) {
+    this.onRouteChange = onRouteChange;
+    window.addEventListener('hashchange', () => this.handleRoute());
   }
 
-  // Хуудас анх ачаалагдахад renderRoute() ажиллана
-  window.addEventListener("load", renderRoute);
+  getCurrentPath() {
+    let hash = window.location.hash || '';
+    // support #/cart, #cart, #!/cart
+    hash = hash.replace(/^#\!?/, '');
+    if (!hash) return '/';
+    if (!hash.startsWith('/')) hash = '/' + hash;
+    // strip trailing slash except root
+    if (hash.length > 1 && hash.endsWith('/')) hash = hash.slice(0, -1);
+    return hash;
+  }
 
-  // URL-ийн # хэсэг өөрчлөгдөх бүрд renderRoute() дахин ажиллана
-  window.addEventListener("hashchange", renderRoute);
+  navigate(path) {
+    if (!path.startsWith('/')) path = '/' + path;
+    if (this.getCurrentPath() === path) {
+      // force re-handle when same path (e.g. category click while already on catalog)
+      this.handleRoute();
+      return;
+    }
+    window.location.hash = path;
+  }
+
+  handleRoute() {
+    const path = this.getCurrentPath();
+    const pageName = ROUTES[path] || 'notFound';
+    this.onRouteChange(pageName, path);
+  }
 }

@@ -1,24 +1,16 @@
-// <section class="section">
-//      <div class="container">
-//          <h1> title </h1>
-//          content
-//      </div>
-// </section>
+import { renderNavbar } from '../components/navbar.js';
+import { renderFooter } from '../components/footer.js';
+import { renderInfoModal } from '../components/infoModal.js';
 
-export function renderPageLayout({
-  id = "",
-  title = "",
-  content = "",
-  sectionClass = "section",
-  containerClass = "container",
-  titleClass = "app-title",
-}) {
+export function renderPageLayout({ txt, currentLang, theme, currentPath, contentHtml, cartCount = 0 }) {
   return `
-    <section ${id ? `id="${id}"` : ""} class="${sectionClass}">
-      <div class="${containerClass}">
-        ${title ? `<h1 class="${titleClass}">${title}</h1> <div class="app-line"></div>` : ""}
-        ${content}
-      </div>
-    </section>
+    <div class="ll-app">
+      ${renderNavbar({ txt, currentLang, theme, currentPath, cartCount })}
+      <main class="ll-main">
+        ${contentHtml}
+      </main>
+      ${renderFooter({ txt })}
+      ${renderInfoModal()}
+    </div>
   `;
 }

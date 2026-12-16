@@ -1,5 +1,11 @@
-export const DATA_MODE = "local"; 
-export const LOCAL_NUTRITIONS_URL = "./data/nutritionsEnMn.json";
-
-export const API_BASE_URL = "https://example.com/api";
-export const API_NUTRITIONS_URL = `${API_BASE_URL}/nutritions`;
+export const CONFIG = {
+  appName: 'Liquorland',
+  logoUrl: './img/ui/logo.jpg',
+  defaultLang: 'mn',
+  supportedLangs: [
+    { code: 'mn', label: 'MN', fullName: 'Монгол' },
+    { code: 'en', label: 'EN', fullName: 'English' },
+    { code: 'ko', label: 'KO', fullName: '한국어' }
+  ],
+  defaultTheme: 'dark'
+};

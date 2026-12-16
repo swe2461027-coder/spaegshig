@@ -1,28 +1,24 @@
-// Light / Dark загварын ӨНГӨ ганц. Фонт, хэлбэр, байрлал, хэмжээнд хүрэхгүй.
-
-// Bulma-ийн бүх саарал өнгийг (хүснэгт, input, border, текст) нэг өнгөний
-// аймагт (hue) оруулж, загвар бүрийг бүхэлд нь өөр өнгөний мэдрэмжтэй болгоно.
-:root[data-theme="light"] {
-  --bulma-scheme-h: 34;
-  --bulma-scheme-s: 38%;
+:root,
+[data-theme="dark"] {
+  --bg-primary: #0d0f12;
+  --bg-secondary: #16191f;
+  --bg-elevated: #1e222a;
+  --text-primary: #f4f1ea;
+  --text-muted: #9da3ae;
+  --accent-gold: #d4a359;
+  --accent-gold-hover: #e5b86f;
+  --border-color: rgba(212, 163, 89, 0.2);
+  --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
-:root[data-theme="dark"] {
-  --bulma-scheme-h: 226;
-  --bulma-scheme-s: 42%;
-}
-
-html,
-body {
-  background-color: var(--page-bg);
-  color: var(--text-main);
-}
-
-:root .navbar {
-  background-color: var(--navbar-bg);
-}
-
-:root .table thead th {
-  background-color: var(--table-head-bg);
-  color: var(--table-head-color);
+[data-theme="light"] {
+  --bg-primary: #faf8f5;
+  --bg-secondary: #ffffff;
+  --bg-elevated: #f1ede6;
+  --text-primary: #1a1816;
+  --text-muted: #5c5751;
+  --accent-gold: #9e6b21;
+  --accent-gold-hover: #b87e28;
+  --border-color: rgba(158, 107, 33, 0.22);
+  --shadow-card: 0 10px 25px rgba(26, 24, 22, 0.08);
 }

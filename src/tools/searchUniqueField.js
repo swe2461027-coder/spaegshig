@@ -1,4 +1,5 @@
-const fs = require("fs");
-const data = JSON.parse(fs.readFileSync("./src/data/nutritions.json", "utf8"));
-const uniqueFields = [...new Set(data.map((item) => item.collection_information["Collection area"]))];
-console.log(uniqueFields);
+// Book 2.9 style helper — list unique categories from drinks.json
+import fs from 'fs';
+const data = JSON.parse(fs.readFileSync(new URL('../data/drinks.json', import.meta.url), 'utf8'));
+const cats = [...new Set(data.map(d => d.category))];
+console.log(cats.join('\n'));
